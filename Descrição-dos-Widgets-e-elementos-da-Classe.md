@@ -44,6 +44,7 @@ Seção de Equipes:
    Image.asset: Para exibir o logotipo de cada equipe (atributo logoEquipe na classe Equipe).
    Text: Exibe o nome da equipe (atributo nomeEquipe na classe Equipe), alinhado abaixo do logotipo.
    Classe Equipe: Contém atributos logoEquipe e nomeEquipe, representando o logotipo e nome de cada equipe.
+
 3. Rodapé:
 
   Text: Exibe o texto de copyright no rodapé, com o estilo centralizado.
@@ -69,9 +70,13 @@ Seção de Equipes:
 4. Colunas e Dados:
 
    Equipe: Exibe o nome da equipe (atributo nomeEquipe na classe Classificacao) e o logotipo (logoEquipe) usando um Row com um Image.asset para a logo e um Text para o nome da equipe.
+
    Vitórias (Vit): Atributo numVitoria da classe Classificacao.
+
    Derrotas (Der): Atributo numDerrota da classe Classificacao.
+
    Pontos (Pon): Atributo numPontos da classe Classificacao.
+
    Aproveitamento (AP%): Atributo aproveitamento da classe Classificacao, com o valor calculado pelo método calcularAproveitamento().
 
 5. Rodapé:
