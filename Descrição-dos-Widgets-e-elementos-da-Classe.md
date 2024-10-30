@@ -100,9 +100,13 @@ Seção de Equipes:
 4. Colunas e Dados:
 
    Equipe: Exibe o nome da equipe (atributo nomeEquipe na classe Classificacao) e o logotipo (logoEquipe) usando um Row com um Image.asset para a logo e um Text para o nome da equipe.
+
    Vitórias (Vit): Atributo numVitoria da classe Classificacao.
+
    Derrotas (Der): Atributo numDerrota da classe Classificacao.
+
    Pontos (Pon): Atributo numPontos da classe Classificacao.
+
    Aproveitamento (AP%): Atributo aproveitamento da classe Classificacao, com o valor calculado pelo método calcularAproveitamento().
 
 5. Rodapé:
@@ -115,41 +119,63 @@ Text: Um widget Text para exibir o texto de copyright no rodapé, centralizado e
 1. Cabeçalho Superior:
 
    AppBar: Para exibir o cabeçalho com o logo, ícone de busca e ícone de menu.
+
    Row (dentro do AppBar): Organiza os ícones do logo, busca e menu em uma linha.
+
    Image.asset: Para o logo do NBB Caixa.
+
    IconButton: Para o ícone de busca.
+
    IconButton: Para o ícone de menu hambúrguer.
 
 2. Imagem do Ginásio:
 
    Container com BoxDecoration (ou diretamente um Image widget) para mostrar a imagem do ginásio.
+
    Image.asset: Exibe a imagem da quadra ocupando a largura da tela.
 
 3. Seção de Identificação da Equipe:
 
    Column: Organiza o logotipo e o nome da equipe verticalmente.
+
    Image.asset: Para exibir o logotipo do Corinthians.
+
    Text: Para o nome "Sport Club Corinthians Paulista", com estilo personalizado.
 
 4. Seção dos Principais Jogadores:
 
    Column: Para o título e lista dos jogadores.
+
    Text: Exibe "Principais Jogadores" como título.
+
    Row: Organiza os cards dos jogadores em uma linha.
+
    Expanded (para cada jogador): Envolve o card de cada jogador, ocupando uma fração igual do espaço horizontal.
+
    Card: Para criar o estilo visual do card de cada jogador.
+
    Column (dentro do Card): Organiza as informações verticalmente.
+
    Text: Exibe a posição, altura e idade.
+
    Text: Exibe o nome do jogador.
+
    Image.asset: Mostra a foto do jogador.
 
 5. Informações da Equipe:
 
    Column: Para organizar as diferentes seções.
+
    Text: Exibe o título "Informações da Equipe".
+
    Row (ou Column, dependendo do layout desejado): Para organizar as informações do técnico e da comissão técnica.
+
    Column (para o técnico): Contém uma Image.asset para a foto do técnico e um Text para o nome.
+
    Column (para a comissão técnica): Lista de membros, cada um com Text widgets para os nomes e funções.
+
    Container ou Column: Para informações sobre o ginásio e contato.
+
    Text: Exibe o endereço do ginásio e a capacidade.
+
    Text: Exibe informações de contato, como site, telefone e e-mail.
